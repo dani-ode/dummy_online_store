@@ -1,0 +1,66 @@
+# Online Store API
+
+## Installation
+
+```bash
+composer install
+cp .env.example .env
+```
+
+Import database:
+
+```bash
+mysql -u root -p dummy_online_store < database/schema.sql
+```
+
+Run server:
+
+```bash
+php -S localhost:8000 -t public
+```
+
+## Endpoints
+
+### Create Product
+
+POST /api/products
+
+```json
+{
+  "name": "iPhone",
+  "price": 10000000,
+  "stock": 10
+}
+```
+
+### Create Order
+
+POST /api/orders
+
+```json
+{
+  "product_id": 1,
+  "qty": 1
+}
+```
+
+## Flash Sale Test
+
+Set stock product = 10
+
+Run:
+
+```bash
+php tests/FlashSaleTest.php
+```
+
+Expected:
+
+```text
+Success : 10
+Failed : 90
+```
+
+Stock never becomes negative because inventory is protected using:
+
+SELECT ... FOR UPDATE
