@@ -1,20 +1,21 @@
 {
-    "name": "odemd/dummy_online_store",
-    "description": "for assesment test",
-    "require-dev": {
-        "vlucas/phpdotenv": "^5.6",
-        "phpunit/phpunit": "^11.5"
-    },
-    "autoload": {
-        "psr-4": {
-            "Odemd\\DummyOnlineStore\\": "src/"
-        }
-    },
-    "authors": [
-        {
-            "name": "dani-ode",
-            "email": "ode.m.dani@gmail.com"
-        }
-    ],
-    "require": {}
+  "name": "odemd/dummy_online_store",
+  "description": "for assesment test",
+  "require": {
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "Odemd\\DummyOnlineStore\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "dani-ode",
+      "email": "ode.m.dani@gmail.com"
+    }
+  ]
 }

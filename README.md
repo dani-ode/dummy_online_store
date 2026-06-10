@@ -64,3 +64,8 @@ Failed : 91
 Stock never becomes negative because inventory is protected using:
 
 SELECT ... FOR UPDATE
+
+## demo api :
+
+POST https://dummy-online-store.daniode.com/api/products
+POST https://dummy-online-store.daniode.com/api/orders
