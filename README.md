@@ -68,4 +68,5 @@ SELECT ... FOR UPDATE
 ## demo api :
 
 POST https://dummy-online-store.daniode.com/api/products
+
 POST https://dummy-online-store.daniode.com/api/orders
