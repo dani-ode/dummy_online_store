@@ -54,11 +54,11 @@ Run:
 php tests/FlashSaleTest.php
 ```
 
-Expected:
+If Product Stock is 9, then Expected:
 
 ```text
-Success : 10
-Failed : 90
+Success : 9
+Failed : 91
 ```
 
 Stock never becomes negative because inventory is protected using:
